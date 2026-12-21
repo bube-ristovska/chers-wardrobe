@@ -1,4 +1,4 @@
-# Closet-Tron 2000
+# Clueless closet
 
 I vibe coded this app for picking outfits from the clothes I already own. The design is inspired by the iconic 90's movie *Clueless*: a chunky retro computer screen, an animal-print background, a pixel font and big 3D buttons.
 
